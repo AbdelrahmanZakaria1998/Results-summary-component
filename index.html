@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Frontend Mentor | Results summary component</title>
+  </head>
+  <body>
+    <main>
+      <!-- Result Card -->
+      <article class="results-card">
+        <div class="results">
+          <h2 class="results-title">Your Result</h2>
+          <div class="circle">
+            <div class="score">
+              <p>
+                <span class="score-value">76</span>
+                <span class="score-total">of 100</span>
+              </p>
+            </div>
+          </div>
+          <div class="results-text">
+            <h3 class="great">Great</h3>
+            <p>
+              You scored higher than 65% of the people who have taken these
+              tests.
+            </p>
+          </div>
+        </div>
+        <!-- Summary Card -->
+        <div class="summary">
+          <h2 class="summary-title">Summary</h2>
+          <!-- Summary List -->
+          <ul class="summary-list">
+            <!-- Item 1 => Reaction -->
+            <li class="summary-item summary-item--reaction">
+              <div class="summary-left">
+                <img src="./assets/images/icon-reaction.svg" alt="" />
+                <span class="summary-label">Reaction</span>
+              </div>
+              <div class="summary-score">
+                <span class="summary-value">80</span>
+                <span class="summary-total"> / 100</span>
+              </div>
+            </li>
+            <!-- Item 2 => Memory -->
+            <li class="summary-item summary-item--memory">
+              <div class="summary-left">
+                <img src="./assets/images/icon-memory.svg" alt="" />
+                <span class="summary-label">Memory</span>
+              </div>
+              <div class="summary-score">
+                <span class="summary-value">92</span>
+                <span class="summary-total"> / 100</span>
+              </div>
+            </li>
+            <!-- Item 3 => Verbal -->
+            <li class="summary-item summary-item--verbal">
+              <div class="summary-left">
+                <img src="./assets/images/icon-verbal.svg" alt="" />
+                <span class="summary-label">Verbal</span>
+              </div>
+              <div class="summary-score">
+                <span class="summary-value">61</span>
+                <span class="summary-total"> / 100</span>
+              </div>
+            </li>
+            <!-- Item 4 => Visual -->
+            <li class="summary-item summary-item--visual">
+              <div class="summary-left">
+                <img src="./assets/images/icon-visual.svg" alt="" />
+                <span class="summary-label">Visual</span>
+              </div>
+              <div class="summary-score">
+                <span class="summary-value">73</span>
+                <span class="summary-total"> / 100</span>
+              </div>
+            </li>
+          </ul>
+          <button class="summary-btn">Continue</button>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
